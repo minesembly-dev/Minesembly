@@ -8,6 +8,7 @@
 [![Language](https://img.shields.io/badge/Language-Assembly-6E4C13?style=for-the-badge)](#)
 [![Scripts](https://img.shields.io/badge/Scripts-PowerShell%20%7C%20Batch-012456?style=for-the-badge)](#)
 [![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-FF8C00?style=for-the-badge)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](#license)
 [![Author](https://img.shields.io/badge/Author-khangchamcomchamacong-2EA043?style=for-the-badge)](#)
 
 [Vietnamese](#vietnamese) • [English](#english)
@@ -42,6 +43,10 @@ Dự án này vừa là một thử thách kỹ thuật, vừa là sân chơi đ
 >
 > 📌 **Ghi chú:** **Minesembly** đang trong quá trình phát triển dần từng phần. Nhiều tính năng còn sơ khai hoặc đang được tinh chỉnh, nên cấu trúc mã nguồn và cách vận hành có thể thay đổi theo từng bản cập nhật.
 
+### 📄 Giấy phép
+
+Dự án được phát hành theo giấy phép **MIT License**. Bạn có thể tự do sử dụng, chỉnh sửa và phân phối lại mã nguồn theo các điều khoản của giấy phép này (xem chi tiết tại file `LICENSE`).
+
 ---
 
 ## English
@@ -69,3 +74,7 @@ It is both a technical challenge and a playground for sharpening systems thinkin
 > 🔒 **Security Notice:** **Microsoft Client credentials / Client ID are not publicly disclosed** in this repository.
 >
 > 📌 **Note:** **Minesembly** is actively evolving piece by piece. Many features are still early-stage or experimental, so the codebase structure and behavior may change across updates.
+
+### 📄 License
+
+This project is licensed under the **MIT License** — see the `LICENSE` file for details.
