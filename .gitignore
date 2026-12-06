@@ -1,0 +1,10 @@
+*.obj
+*.exe
+*.pdb
+*.ilk
+session.ini
+profiles.ini
+client_id.txt
+settings.json
+instances/
+client_id.txt
