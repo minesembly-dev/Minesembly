@@ -11,6 +11,12 @@ jobs:
       - uses: ilammy/msvc-dev-cmd@v1
       - run: build.bat
         shell: cmd
+      - name: debug secret presence (never prints the value)
+        shell: pwsh
+        run: |
+          Write-Host "repo = ${{ github.repository }}"
+          Write-Host "event = ${{ github.event_name }}"
+          Write-Host "secret set = $('${{ secrets.MINESEMBLY_CLIENT_ID }}' -ne '')"
       - name: write client id (official repo only)
         if: github.repository == 'minesembly-dev/Minesembly' && github.event_name != 'pull_request'
         shell: pwsh
