@@ -291,7 +291,8 @@ fBootCmd    db 'powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle H
 sLaunchPs   db "launch.ps1",0
 sMsLoginPs  db "ms_login.ps1",0
 sAnalyzePs  db "analyze.ps1",0
-scriptTbl   dq offset sLaunchPs, offset sMsLoginPs, offset sAnalyzePs
+sClientId   db "client_id.txt",0
+scriptTbl   dq offset sLaunchPs, offset sMsLoginPs, offset sAnalyzePs, offset sClientId
 sNoScript   db "Error: launch.ps1 is missing. Put the scripts next to Minesembly.exe (or push them to GitHub) and restart.",0
 sBootFile   db "bootstrap.ps1",0
 sBootStart  db "First run: downloading components from GitHub...",0
@@ -2162,7 +2163,7 @@ cpBack:
 cpGo:
     xor esi,esi
 cpLoop:
-    cmp esi,3
+    cmp esi,4
     jge cpEnd
     lea rdx,scriptTbl
     mov rdx,[rdx+rsi*8]
